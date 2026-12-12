@@ -8,6 +8,8 @@ require("netrw")
 require("statusline")
 require("find")
 require("grep")
+require("autocommands")
+require("formatting")
 
 vim.api.nvim_create_autocmd("FileType", {
   pattern = "netrw",

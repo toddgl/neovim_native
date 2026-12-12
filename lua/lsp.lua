@@ -1,5 +1,5 @@
 -- lsp
-vim.lsp.enable({ "lua_ls", "tsc" })
+vim.lsp.enable({ "lua_ls", "pylsp", "tsc" })
 vim.diagnostic.config({ virtual_text = true })
 
 vim.api.nvim_create_autocmd("LspAttach", {
