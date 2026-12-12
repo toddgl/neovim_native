@@ -1,4 +1,3 @@
-
 ---
 vim.g.mapleader = " "
 
@@ -7,3 +6,13 @@ require("lsp")
 require("colorscheme")
 require("netrw")
 require("statusline")
+require("find")
+require("grep")
+
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "netrw",
+  callback = function()
+    vim.bo.bufhidden = "wipe"
+  end,
+})
+
