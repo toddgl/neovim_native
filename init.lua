@@ -11,6 +11,7 @@ require("grep")
 require("autocommands")
 require("formatting")
 require("autopairs")
+require("markdown")
 
 vim.api.nvim_create_autocmd("FileType", {
 	pattern = "netrw",
