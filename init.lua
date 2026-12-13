@@ -10,11 +10,11 @@ require("find")
 require("grep")
 require("autocommands")
 require("formatting")
+require("autopairs")
 
 vim.api.nvim_create_autocmd("FileType", {
-  pattern = "netrw",
-  callback = function()
-    vim.bo.bufhidden = "wipe"
-  end,
+	pattern = "netrw",
+	callback = function()
+		vim.bo.bufhidden = "wipe"
+	end,
 })
-
