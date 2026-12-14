@@ -6,7 +6,6 @@ vim.o.softtabstop = 2
 vim.o.signcolumn = "yes"
 vim.o.undofile = true
 vim.o.autoread = true
-vim.o.laststatus = 3
 vim.o.cmdheight = 0
 
 -- Use Tree-sitter to determine fold levels
@@ -20,3 +19,9 @@ vim.opt.foldenable = true
 
 -- Optional: Clean up the text displayed on a folded line
 vim.opt.foldtext = ""
+
+-- Open splits on the right rather tan thne default left
+vim.opt.splitright = true
+
+-- Always show statusline (use 3 for a single global statusline)
+vim.o.laststatus = 3
