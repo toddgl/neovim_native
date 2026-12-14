@@ -1,6 +1,9 @@
 --- ~/.config/nvim_native/lua/statusline
 ---
 
+--- ~/.config/nvim_native/lua/statusline
+---
+
 local function set_stl_highlights()
 	local pms = vim.api.nvim_get_hl(0, { name = "PmenuSel", link = false })
 	local dir = vim.api.nvim_get_hl(0, { name = "Directory", link = false })
@@ -39,6 +42,7 @@ local modes = {
 }
 
 local ft_icons = {
+	directory = { icon = " ", hl = "StlIconMd" },
 	python = { icon = " ", hl = "StlIconPy" },
 	lua = { icon = " ", hl = "StlIconLua" },
 	markdown = { icon = " ", hl = "StlIconMd" },
@@ -71,7 +75,7 @@ local function update_git_and_path()
 		return
 	end
 
-	local file_dir = vim.fn.fnamemodify(filepath, ":h")
+	local file_dir = vim.fn.isdirectory(filepath) == 1 and filepath or vim.fn.fnamemodify(filepath, ":h")
 	local root = vim.fn.system({ "git", "-C", file_dir, "rev-parse", "--show-toplevel" }):gsub("%s+$", "")
 	if vim.v.shell_error == 0 and root ~= "" then
 		vim.b.git_branch = vim.fn.system({ "git", "-C", file_dir, "branch", "--show-current" }):gsub("%s+$", "")

@@ -5,7 +5,7 @@ vim.g.mapleader = " "
 require("options")
 require("lsp")
 require("colorscheme")
-require("netrw")
+require("dir")
 require("find")
 require("grep")
 require("autocommands")

@@ -2,6 +2,18 @@
 
 This is an implementation of neovim version 12.6+ that doesn't use plugins 
 
+### Directory Administration
+
+| Keybind    | Action                                                                                    |
+| ---------- | ----------------------------------------------------------------------------------------- |
+| <leader> e | Open the directory view in the left side bar                                              |
+| < Ctl>     | Opens folders inside the sidebar, or opens files in the main editing window to the right. |
+| -          | Built into dir.lua by default; navigates up to the parent directory.                      |
+| %          | Prompts for a filename (supports nested paths like sub/file.lua) and creates it.          |
+| d          | Prompts for a folder name and creates it.                                                 |
+| R          | Prompts to rename the file or folder under the cursor.                                    |
+| D          | Prompts for confirmation and deletes the file or folder under the cursor.                 |
+
 ### Buffers
 
 | Keybind    | Action                                                 |
